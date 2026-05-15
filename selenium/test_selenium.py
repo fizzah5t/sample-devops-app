@@ -10,7 +10,7 @@ options.add_argument("--disable-dev-shm-usage")
 
 driver = webdriver.Chrome(options=options)
 
-driver.get("http://host.docker.internal:5000")
+driver.get("http://localhost:5000")
 
 title = driver.find_element(By.TAG_NAME, "h1").text
 
