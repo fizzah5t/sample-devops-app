@@ -11,7 +11,7 @@ pipeline {
 
         stage('Unit Test') {
             steps {
-                sh 'docker run --rm flask-app pytest'
+                sh 'docker run --rm flask-app pytest test_app.py -v'
             }
         }
 
