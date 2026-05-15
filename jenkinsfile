@@ -11,8 +11,7 @@ pipeline {
 
         stage('Unit Test') {
             steps {
-                sh 'pip install -r requirements.txt'
-                sh 'pytest'
+                sh 'docker run --rm flask-app pytest'
             }
         }
 
